@@ -1,4 +1,4 @@
-# 🔴 VALORANT | Tactical Hack Framework (Concept)
+# 🔴 VALORANT | Tactical Hack Framework 
 
 > Precision. Control. Vision.  
 > Inspired by the competitive intensity and visual language of **VALORANT**.
@@ -15,9 +15,7 @@
 
 **VALORANT Tactical Hack Framework** is a **conceptual and educational project** focused on exploring the architecture, UI/UX, and logic behind tactical game overlays and analysis tools.
 
-The project is designed as a **simulation / prototype**, showcasing how advanced competitive interfaces *could* be structured — without interacting with live games or bypassing any protections.
 
-> ⚠ This repository is for **educational, research, and showcase purposes only**.
 
 ---
 
@@ -31,7 +29,7 @@ The project is designed as a **simulation / prototype**, showcasing how advanced
 - ⚙ Modular & scalable framework
 - ⚡ Smooth animations & low-latency rendering
 
-> All features are implemented as **visual or logical demonstrations only**.
+
 
 ---
 
